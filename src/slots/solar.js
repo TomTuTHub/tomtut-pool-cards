@@ -17,7 +17,7 @@ import { numText, isOn, istAktivText } from "../shared/util.js";
  *
  * Das Bild ist seit Iteration 7 keine einzelne Zeichnung mehr, sondern ein
  * FELD: drei OKU-Panels nebeneinander in Perspektive, zusammengesetzt von
- * tools/prepare-assets.py. Quelle ist Selinas handgezeichnetes Panel
+ * tools/prepare-assets.py. Quelle ist das handgezeichnete Panel
  * (OKU_Panel.png) — Iteration 9 hatte kurz Thomas' Echtfoto OKU.png, seit
  * Iteration 13 ist die Card wieder durchgehend im Zeichenstil. Die
  * Komposition und damit alle Overlay-Defaults unten sind gleich geblieben

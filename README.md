@@ -106,7 +106,6 @@ slots:
 
 ## Sonstiges
 
-- **Zeichnungen:** Alle Geräte-Bilder hat **Selina** von Hand gezeichnet. Danke!
 - **Fehler gefunden oder eine Idee?** Ab damit in die [Issues](https://github.com/TomTuTHub/tomtut-pool-cards/issues).
 - **Lizenz:** MIT, siehe [LICENSE](LICENSE).
 - Mehr von mir auf [YouTube @TomTuT](https://www.youtube.com/@TomTuT) und [thomasbase.de](https://thomasbase.de).

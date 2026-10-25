@@ -25,7 +25,7 @@ import { isOn, numOf, numText, fmt, toWatt, stateText, nameOf, domainOf } from "
  * "Liquid Glass"). Dort hängt heute ein handgebautes picture-elements-
  * Kästchen von 500 × 282 px: Becken + Pooltemperatur, Solar mit Vor-/
  * Rücklauf, drei kleine Kacheln. Genau diese Dichte, aber in der Optik der
- * Card (Selinas Zeichnungen) und ohne zweite Konfiguration:
+ * Card (handgezeichnete Bilder) und ohne zweite Konfiguration:
  *
  *   view: mini     dieselbe Config (hero + slots) wie die volle Ansicht
  *   view: voll     Default — alles wie bisher (auch ohne den Schlüssel)
@@ -33,7 +33,7 @@ import { isOn, numOf, numText, fmt, toWatt, stateText, nameOf, domainOf } from "
  * Aufbau: oben das Becken klein (Form + Temperatur, pH/RX/Zulauf als
  * Kästchen daneben), darunter die Geräte als Kacheln — ab 440 px Card-Breite
  * in EINER Zeile (bis 5 Geräte, darüber zwei Zeilen), schmaler im 2er-Raster
- * mit liegenden Kacheln. Pro Kachel Selinas Bild, die 1–2 wichtigsten Werte
+ * mit liegenden Kacheln. Pro Kachel die Zeichnung des Geräts, die 1–2 wichtigsten Werte
  * und der Zustand farbig; keine Taster, keine Regler.
  *
  * Tipp auf eine Kachel (oder das Becken) öffnet den vollen Kasten als

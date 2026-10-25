@@ -5,7 +5,7 @@ Erzeugt die ausgelieferten PNGs in dist/ aus dem Original-Artwork.
 Das Original-Artwork liegt bewusst NICHT im Repo — HACS laedt den
 Plugin-Ordner in jede Home-Assistant-Installation, deshalb enthaelt dist/
 nur die optimierten Dateien. Quelle sind seit Iteration 7 ausschliesslich
-Selinas handgezeichnete Originale (© TomTuT); KI-generierte Geraetebilder
+handgezeichnete Originale (© TomTuT); KI-generierte Geraetebilder
 gibt es nicht mehr.
 
 Aufruf:
@@ -15,13 +15,13 @@ Mehrere Quellordner werden der Reihe nach durchsucht, der erste Treffer
 gewinnt. Typischer Aufruf auf der Werkbank:
 
     python3 tools/prepare-assets.py \\
-        /mnt/nas/proxmox-container/studio/vorgaenge/ka-973/assets/selina \\
-        /mnt/nas/proxmox-container/studio/vorgaenge/ka-973/assets/generiert
+        <ordner-mit-zeichnungen> \\
+        <ordner-mit-ki-bildern>
 
 (Die Becken ausser dem Oval liegen noch im zweiten Ordner; alle Geraete,
 Sprites, Marker UND das Solar-Panel kommen aus dem ersten. Der Ordner
 assets/thomas-fotos wird seit Iteration 13 nicht mehr gebraucht: das
-Solarfeld ist wieder Selinas Zeichnung OKU_Panel.png statt Thomas' Foto
+Solarfeld ist wieder die Zeichnung OKU_Panel.png statt Thomas' Foto
 OKU.png — die Card ist durchgehend im Zeichenstil, ein Foto faellt heraus.)
 
 Was passiert:
@@ -124,9 +124,9 @@ MARKER = [
 # setzt UEBERLAPP auf 0,88 — dann liegen die Panels fast deckungsgleich
 # uebereinander und das Bild wird hochkant (und der Slot entsprechend hoch).
 # ---------------------------------------------------------------------------
-# Quelle ist Selinas handgezeichnetes Panel (assets/selina). In Iteration 9
+# Quelle ist das handgezeichnete Panel (Zeichnungs-Ordner). In Iteration 9
 # stand hier kurz Thomas' Echtfoto OKU.png; seit Iteration 13 ist es wieder die
-# Zeichnung, weil der Rest der Card durchgehend Selinas Strich ist und das Foto
+# Zeichnung, weil der Rest der Card durchgehend handgezeichnet ist und das Foto
 # sichtbar herausfiel. Beide Motive sind fast gleich proportioniert (~0,55
 # Breite/Hoehe getrimmt), die Komposition bleibt damit unveraendert.
 SOLAR_PANEL = "OKU_Panel.png"

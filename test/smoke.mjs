@@ -1627,7 +1627,7 @@ check("Hero setzt die gemessenen Anker der gewaehlten Form", () => {
 
 check("Pumpe: Artwork und Seitenverhaeltnis des neuen Motivs", () => {
   assert.equal(pkg.DEVICE_IMAGES.pump, "poolpumpe_transparent.png");
-  /* Iteration 7: Selinas Zeichnung `Pumpe.png` statt des KI-Platzhalters */
+  /* Iteration 7: die Zeichnung `Pumpe.png` statt des KI-Platzhalters */
   assert.ok(Math.abs(pkg.DEVICE_RATIOS.pump - 1126 / 756) < 1e-9, "Ratio nicht nachgezogen");
 });
 check("Pumpe: Laufrad sitzt auf der Volute und bleibt darin", () => {
@@ -2122,7 +2122,7 @@ check("v1-Config: Becken-Sprites kommen ab Werk dazu, ohne die Config zu aendern
 });
 
 /* ================================================================== */
-/* Iteration 7 — Selinas Artwork, Solarfeld, UV-Groesse, Editor-Farben */
+/* Iteration 7 — handgezeichnetes Artwork, Solarfeld, UV-Groesse, Editor-Farben */
 /* ================================================================== */
 
 const pngGroesse = (datei) => {
@@ -2186,7 +2186,7 @@ const komposition = JSON.parse(
 );
 
 check("Solar: das Feld ist die Komposition aus drei OKU-Panels", () => {
-  /* Selinas gezeichnetes Panel — Iteration 9 hatte kurz Thomas' Echtfoto
+  /* Das handgezeichnete Panel — Iteration 9 hatte kurz Thomas' Echtfoto
      OKU.png, seit Iteration 13 ist die Card wieder durchgehend gezeichnet */
   assert.equal(komposition.quelle, "OKU_Panel.png");
   assert.equal(komposition.panels, 3);

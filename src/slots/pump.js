@@ -15,7 +15,7 @@ import { isOn, seit, numText, istTot, domainOf } from "../shared/util.js";
  *     Beim Umschalten werden erst alle anderen Stufen ausgeschaltet, dann die
  *     gewählte eingeschaltet (Motorschutz). STOP schaltet alle Stufen aus.
  *
- * Die Positions-Defaults sind an Selinas Zeichnung vermessen (Iteration 7,
+ * Die Positions-Defaults sind an der Zeichnung vermessen (Iteration 7,
  * 2026-09-21, Motiv `Pumpe.png`) und im Editor frei verschiebbar:
  *   Laufrad       mittig auf der Volute (dem gerippten Spiralgehäuse zwischen
  *                 Vorfilter und Motor), klein genug, um darin zu bleiben

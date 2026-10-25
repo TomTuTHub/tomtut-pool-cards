@@ -52,7 +52,7 @@ möglich, aber nie nötig. Hier steht jede Option im Detail.
   HA-Entities-Karte (Titel + 4 Zeilen in 384 × 268 px), als `layout: kacheln` ein 2-Spalten-Raster.
 - **Mini-Ansicht** (`view: mini`) — die ganze Anlage kompakt in **einer** Card, z.B. fürs
   kleine Wand-Tablet: oben das Becken mit Temperatur (pH/RX/Zulauf daneben), darunter jedes
-  Gerät als Kachel mit Selinas Bild, den ein, zwei wichtigsten Werten und seinem Zustand
+  Gerät als Kachel mit seinem gezeichneten Bild, den ein, zwei wichtigsten Werten und seinem Zustand
   (grün an, rot aus, „Gesperrt" beim offenen Freigabekontakt). Becken + 4 Geräte passen bei
   500 px Breite in unter 290 px Höhe. Ein Tipp auf eine Kachel öffnet den vollen Kasten als
   Dialog — voll bedienbar bzw. nur Anzeige im Kiosk-Modus. Dieselbe Einrichtung wie die volle
@@ -543,7 +543,7 @@ Entities sind optional; es reicht eine.
 | `temp_out_top` / `temp_out_left` / `temp_out_scale` | `25` / `72` / `105` | Rücklauf-Thermometer |
 | `power_bottom` / `power_left` / `power_scale` / `power_box` / `power_label` | `8` / `42` / `100` / `true` / `true` | Watt-Box |
 
-**Das Bild ist ein Feld, kein Einzelstück:** drei OKU-Absorber (Selinas Zeichnung) stehen nebeneinander in
+**Das Bild ist ein Feld, kein Einzelstück:** drei OKU-Absorber (handgezeichnet) stehen nebeneinander in
 Perspektive (siehe [Artwork](#artwork)). Die Fließrichtung steht fest und wird nur
 beschriftet: der **blaue Pfeil links unten** zeigt ins Feld hinein (kaltes Wasser), der **rote rechts oben**
 vom Feld weg (warmes Wasser) — beide waagerecht nach rechts, quer durchs Feld. Beide sind statisch — eine Fließrichtung kehrt sich nicht um.
@@ -703,7 +703,7 @@ sichtbare Pixel bleibt gleich, die Dateien werden rund 7 % kleiner.
 
 **Die Solarheizung ist eine Komposition.** Eine Solarheizung ist in Wirklichkeit ein Feld aus
 mehreren Absorbern, kein einzelnes Gerät — deshalb gibt es dafür auch kein einzelnes Bild.
-`dist/solar_transparent.png` wird aus **drei Kopien** von Selinas gezeichnetem `OKU_Panel.png`
+`dist/solar_transparent.png` wird aus **drei Kopien** vom handgezeichneten `OKU_Panel.png`
 gebaut (Iteration 9–12 kurz Thomas' Foto `OKU.png`, seit Iteration 13 wieder die Zeichnung): jedes Panel
 steht um 12 % seiner Breite überlappend neben dem linken Nachbarn und 4 % seiner Höhe tiefer,
 gezeichnet von hinten nach vorn. Daraus wird eine Querkachel in der Größenordnung der anderen
