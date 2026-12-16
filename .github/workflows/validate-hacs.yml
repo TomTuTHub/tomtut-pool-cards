@@ -8,8 +8,6 @@ on:
   workflow_dispatch:
   release:
     types: [published]
-  schedule:
-    - cron: "17 3 * * *"
 
 # Nur Leserecht: hacs/action prueft das Repo, schreibt nichts.
 permissions:
